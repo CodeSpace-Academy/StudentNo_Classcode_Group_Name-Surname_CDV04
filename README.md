@@ -1,4 +1,32 @@
-# [CDV04] Custom Cover Letter for Junior React Developer Role
+# CDV04: Custom Cover Letter for Junior React Developer Role
+
+## Overview
+
+This project involves writing a **professional and personalised cover letter** for the Junior React Developer position at Vulindlela. The goal is to clearly communicate enthusiasm, technical skills, and how my background aligns with both the role and the company's mission.
+
+## Position Details
+
+- **Role:** Junior React Developer
+- **Company:** Vulindlela
+- **Location:** Johannesburg, South Africa
+
+Vulindlela is building an innovative **online payments platform** and is looking for a motivated Junior React Developer to contribute to the digital payments space in South Africa.
+
+## What This Project Required
+
+- Writing a cover letter that demonstrates **enthusiasm and suitability** for the role.
+- Highlighting how my **skills and aspirations** align with Vulindlela's mission and the job requirements.
+- Producing a **professional and personalised** document that stands out.
+
+## Link to Cover Letter
+
+[SIBNOB25574_PTO2508_B_Sibabalwe-Nobandla_CDV04](#)
+
+## Submission
+
+- Document named: `SIBNOB25574_PTO2508_B_Sibabalwe-Nobandla_CDV04`
+- Cover letter completed in **Google Docs**
+- GitHub repo link submitted via the **LMS Project Tab**# [CDV04] Custom Cover Letter for Junior React Developer Role
 
 Welcome to the GitHub repository for the [CDV04] project, where students are tasked with crafting a compelling cover letter specifically tailored for the Junior React Developer position at Vulindlela. This project is designed to help you articulate your enthusiasm, suitability, and technical capabilities for this role, highlighting how your background aligns with Vulindlela's mission and the job requirements.
 
@@ -25,7 +53,7 @@ Vulindlela is seeking a talented and motivated Junior React Developer to assist 
 4. Submit the link to your GitHub Repo via the LMS Project Tab by the deadline.
 
 ### Link to Cover Letter
-[Your Google Docs Cover Letter](<insert your Google Docs link here>)
+(https://docs.google.com/document/d/19IQADTXE0DU6u_nW_9Wlhqqr9vXRm5QnSwB6JSPrH9M/edit?usp=sharing)
 
 For detailed project instructions, including the job description and specific sections to include in your cover letter, please refer to the provided project brief on the LMS.
 
